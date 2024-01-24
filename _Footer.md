@@ -1,1 +1,1 @@
-training, hello
+training
